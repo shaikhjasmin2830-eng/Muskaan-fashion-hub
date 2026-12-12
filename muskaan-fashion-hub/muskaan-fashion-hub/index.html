@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muskaan Fashion Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">Muskaan Fashion Hub</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#collections">Collections</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+  <span class="bag">Bag <b id="count">0</b></span>
+</header>
+
+<section class="hero" id="home">
+  <div>
+    <h1>Wear your smile</h1>
+    <p>Festive, everyday and party wear for women, picked to make you feel like yourself.</p>
+    <a class="btn" href="#shop">Shop new arrivals</a>
+  </div>
+  <div class="arches">
+    <div class="arch a1" style="--img:url('images/hero1.jpg')"></div>
+    <div class="arch a2" style="--img:url('images/hero2.jpg')"></div>
+  </div>
+</section>
+
+<section id="collections">
+  <h2>Shop by occasion</h2>
+  <div class="cols">
+    <a href="#shop" data-pick="festive" class="arch c1" style="--img:url('images/festive.jpg')"><span>Festive</span></a>
+    <a href="#shop" data-pick="daily" class="arch c2" style="--img:url('images/daily.jpg')"><span>Everyday</span></a>
+    <a href="#shop" data-pick="party" class="arch c3" style="--img:url('images/party.jpg')"><span>Party</span></a>
+  </div>
+</section>
+
+<section id="shop">
+  <h2>New arrivals</h2>
+  <div class="filters">
+    <button data-f="all" class="on">All</button><button data-f="festive">Festive</button><button data-f="daily">Everyday</button><button data-f="party">Party</button>
+  </div>
+  <div id="products"></div>
+</section>
+
+<section class="about" id="about">
+  <h2>Made for your moments</h2>
+  <p>Muskaan Fashion Hub brings together comfortable fabrics, flattering fits and colours that suit Indian celebrations and busy days alike.</p>
+</section>
+
+<footer id="contact">
+  <h2>Stay in the loop</h2>
+  <form id="join">
+    <input type="email" placeholder="Your email address" aria-label="Email" required>
+    <button class="btn">Subscribe</button>
+  </form>
+  <p>hello@example.com &nbsp; | &nbsp; +91 00000 00000</p>
+  <p>&copy; <span id="year"></span> Muskaan Fashion Hub</p>
+</footer>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
